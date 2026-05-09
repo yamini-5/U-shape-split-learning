@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+new_train/
+new_test/
+models/
+logs/
+*.pth
+*.log
